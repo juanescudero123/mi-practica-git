@@ -1,2 +1,4 @@
 Nombre: Juan Antonio Escudero
 Curso: DAW
+Fecha de practica: 12/17/2026 19:40:28
+Sistema operativo: Windows_NT
